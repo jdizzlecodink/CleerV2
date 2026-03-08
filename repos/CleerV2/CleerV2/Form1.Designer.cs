@@ -37,6 +37,7 @@
             clOrig = new ColumnHeader();
             clDup = new ColumnHeader();
             Delete = new ColumnHeader();
+            label1 = new Label();
             ((System.ComponentModel.ISupportInitialize)fileSystemWatcher1).BeginInit();
             SuspendLayout();
             // 
@@ -111,11 +112,23 @@
             Delete.Text = "Delete";
             Delete.Width = 70;
             // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.BorderStyle = BorderStyle.FixedSingle;
+            label1.Location = new Point(12, 9);
+            label1.Name = "label1";
+            label1.Size = new Size(310, 47);
+            label1.TabIndex = 5;
+            label1.Text = "1.) Select the folder uou would like to scan for duplicates\r\n2.) Click \"Scan Folder\r\n3.) Double click on any row to choose which file to delete";
+            label1.Click += label1_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(902, 484);
+            Controls.Add(label1);
             Controls.Add(lstViewFile);
             Controls.Add(button2);
             Controls.Add(filePathBox);
@@ -138,5 +151,6 @@
         private ColumnHeader clOrig;
         private ColumnHeader clDup;
         private ColumnHeader Delete;
+        private Label label1;
     }
 }
